@@ -64,9 +64,9 @@
     "clickhouse": {
       "files": [
         {
-          "path": "com/clickhouse/clickhouse-jdbc/0.11.2/clickhouse-jdbc-0.11.2-all.jar",
-          "sha256": "2f3a0ee866119948102008107af6a8f4301cacb132975d1a4441895ca62f5713",
-          "size": 13766998
+          "path": "com/clickhouse/clickhouse-jdbc/0.11.3/clickhouse-jdbc-0.11.3-all.jar",
+          "sha256": "23ec70e651d69b6e761a1a3fed2fcff749c99a97c39696087d7ca8177ef2a2a2",
+          "size": 13767454
         },
         {
           "path": "org/slf4j/slf4j-api/2.0.19/slf4j-api-2.0.19.jar",
@@ -74,8 +74,8 @@
           "size": 70246
         }
       ],
-      "key": "de07bc58ebe5ff352f07f8e729abd7747c8a1d2994d4d7babec213ccf9ea4b54",
-      "version": "0.11.2"
+      "key": "d73093549dac3f0a597d8278e8b9af1c927a2b1b55bb41c853caa1c1718aea04",
+      "version": "0.11.3"
     },
     "databricks": {
       "files": [
