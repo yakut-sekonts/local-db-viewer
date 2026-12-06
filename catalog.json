@@ -1140,9 +1140,9 @@
     "ucanaccess": {
       "files": [
         {
-          "path": "io/github/spannm/ucanaccess/5.3.0/ucanaccess-5.3.0.jar",
-          "sha256": "2293f6c968e18f26e572d1eb681b1faed6f64fcddb49537f822ff8170f739c2a",
-          "size": 476419
+          "path": "io/github/spannm/ucanaccess/5.4.0/ucanaccess-5.4.0.jar",
+          "sha256": "8fd6a23d99b0d6b61f1b7614c9f24400ed6cd42b7c146495dd6517c13617c482",
+          "size": 515922
         },
         {
           "path": "org/hsqldb/hsqldb/2.7.4/hsqldb-2.7.4.jar",
@@ -1155,8 +1155,8 @@
           "size": 1359716
         }
       ],
-      "key": "cb54b91f1c52b2450a27bc98899864daa59008e0e1cb61e82e43190f45081b36",
-      "version": "5.3.0"
+      "key": "24e182e3d446b2d92ab4826d29f729e9a768c2d71eef0ac8d64de1bb8032db07",
+      "version": "5.4.0"
     },
     "vertica": {
       "files": [
