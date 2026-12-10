@@ -680,13 +680,13 @@
     "snowflake": {
       "files": [
         {
-          "path": "net/snowflake/snowflake-jdbc/4.4.1/snowflake-jdbc-4.4.1.jar",
-          "sha256": "cb225d78ac10336669797dfef8588cffb7e3dae689f14120935831b1f6ba2709",
-          "size": 98932562
+          "path": "net/snowflake/snowflake-jdbc/4.4.2/snowflake-jdbc-4.4.2.jar",
+          "sha256": "8dcc192a7d5452f29c49a21d2f4e347ec3591fb138345ce9a00f15cafb67d2f8",
+          "size": 99370512
         }
       ],
-      "key": "fd35e403f84bc02dd8611cf5381dd3996e52217415b1fb742f474b83730440cb",
-      "version": "4.4.1"
+      "key": "3957652df6eb46c1ec3208a719970e2803236ccf410e21746b05a358afde2d82",
+      "version": "4.4.2"
     },
     "spanner": {
       "files": [
