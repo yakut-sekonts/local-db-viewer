@@ -1118,13 +1118,13 @@
     "teradata": {
       "files": [
         {
-          "path": "com/teradata/jdbc/terajdbc/20.00.00.63/terajdbc-20.00.00.63.jar",
-          "sha256": "156f0634c0cbf4020a346ccdbd8cd54891a86e3a766282dfc840b4a55ab70bde",
-          "size": 1309410
+          "path": "com/teradata/jdbc/terajdbc/20.00.00.65/terajdbc-20.00.00.65.jar",
+          "sha256": "6621b83b46497a47b41ac3acb4cff07703cffae176e87ddf6274b52ce1798bf2",
+          "size": 1310291
         }
       ],
-      "key": "9c5d014dce2a78b588f8d42db968da2c03117f89afa43b206c0d7664c505c1e0",
-      "version": "20.00.00.63"
+      "key": "b64880cebe2cdd3b04641fb5468af136192ab779893cfcaab30f7b906fbc8edc",
+      "version": "20.00.00.65"
     },
     "trino": {
       "files": [
