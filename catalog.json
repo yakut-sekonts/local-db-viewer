@@ -3,13 +3,13 @@
     "calcite": {
       "files": [
         {
-          "path": "org/apache/calcite/avatica/avatica-core/1.29.0/avatica-core-1.29.0.jar",
-          "sha256": "d3ca2f34492909aec7b3ee745ca941f68928b37a3ce075493aa0a463eb50343f",
-          "size": 1318555
+          "path": "org/apache/calcite/avatica/avatica-core/1.30.0/avatica-core-1.30.0.jar",
+          "sha256": "b45a708895eda66595b62063b6fa89ea2a10a49d6eff09661d667d6d95cab89a",
+          "size": 1319539
         },
         {
-          "path": "org/apache/calcite/avatica/avatica-metrics/1.29.0/avatica-metrics-1.29.0.jar",
-          "sha256": "9d6e4f9aca37bc3d527bde29efd67dd9ea8f11fc69e78d07fd8af071caf8558c",
+          "path": "org/apache/calcite/avatica/avatica-metrics/1.30.0/avatica-metrics-1.30.0.jar",
+          "sha256": "9da9faac4758300fa4a0b659b027ef6bbda7065cb79be93039f57e267a53f5c6",
           "size": 15682
         },
         {
@@ -38,19 +38,19 @@
           "size": 594200
         },
         {
-          "path": "org/apache/httpcomponents/client5/httpclient5/5.5/httpclient5-5.5.jar",
-          "sha256": "496b4b0e8d5f3a8139a5d2638486d304758bac3a9c39d76989f663cfd9354fc9",
-          "size": 954979
+          "path": "org/apache/httpcomponents/client5/httpclient5/5.6.4/httpclient5-5.6.4.jar",
+          "sha256": "bdef5f8841145cd76c4c605ff301bc840eea0d5292332b7b892a93316c0d8ee1",
+          "size": 1057058
         },
         {
-          "path": "org/apache/httpcomponents/core5/httpcore5-h2/5.3.4/httpcore5-h2-5.3.4.jar",
-          "sha256": "1fb4f34e4b612e7c127ad693335583587850b17ce9b1c366f9de1ca49fe2c781",
-          "size": 241692
+          "path": "org/apache/httpcomponents/core5/httpcore5-h2/5.4.3/httpcore5-h2-5.4.3.jar",
+          "sha256": "c7db7026b8e2dea39132b04a6069f6671e2858309b20a146ec5c7dd6ed73a0b6",
+          "size": 263675
         },
         {
-          "path": "org/apache/httpcomponents/core5/httpcore5/5.3.5/httpcore5-5.3.5.jar",
-          "sha256": "34ce80396dcf2927406ddcd7c1c9063879220952ad0a2121c10103d3ad2cc3a4",
-          "size": 909394
+          "path": "org/apache/httpcomponents/core5/httpcore5/5.4.3/httpcore5-5.4.3.jar",
+          "sha256": "18bfbbabb478dfb67f31aeaf428c387f3c3df654582e1309f708ee1f3086830a",
+          "size": 955121
         },
         {
           "path": "org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar",
@@ -58,8 +58,8 @@
           "size": 41125
         }
       ],
-      "key": "3e69c57eb8649e8b964a9237a9aa34ee91980c0b3fe977f43723843b47250520",
-      "version": "1.29.0"
+      "key": "46c6fc1722c9bdc138c5c35e7ed25ac51168e0ba5abc5b36c0be82e861a8ee06",
+      "version": "1.30.0"
     },
     "clickhouse": {
       "files": [
