@@ -80,13 +80,13 @@
     "databricks": {
       "files": [
         {
-          "path": "com/databricks/databricks-jdbc/3.4.6/databricks-jdbc-3.4.6.jar",
-          "sha256": "e9a4c0735804d7d5440232198659ddd7a177f898634d128d9cbdac694a9f8de7",
-          "size": 43134019
+          "path": "com/databricks/databricks-jdbc/3.5.0/databricks-jdbc-3.5.0.jar",
+          "sha256": "b64a1e33d7089c83bae3201ef53fb5315f48e809c63743fa3d2d0a750c7ef6ea",
+          "size": 43284186
         }
       ],
-      "key": "306d0a6824e94b9dafc895405d8a1f67872fa5e3757fe203f3211b14a166b865",
-      "version": "3.4.6"
+      "key": "a058c2382d86561269f373fd094177f7207b614cc9131237d0541bbd994055d3",
+      "version": "3.5.0"
     },
     "db2": {
       "files": [
@@ -194,13 +194,13 @@
     "hana": {
       "files": [
         {
-          "path": "com/sap/cloud/db/jdbc/ngdbc/2.30.12/ngdbc-2.30.12.jar",
-          "sha256": "9367dbb9be1a9aeeb019ed5c0205f300a3430a9cade10877f5f79d15cfe63532",
-          "size": 1588079
+          "path": "com/sap/cloud/db/jdbc/ngdbc/2.31.8/ngdbc-2.31.8.jar",
+          "sha256": "22ef2b215829852f944069764e12071ce789117213ab2e4a73c98e1a9f3de419",
+          "size": 1588073
         }
       ],
-      "key": "74799e250807a22dc81bbd5088fe2592563ac3147ffb600b1d90841b186624a9",
-      "version": "2.30.12"
+      "key": "55a55cb83724c1b9798e62226949ac8c334263c6099ce2316dc5c124702ff95b",
+      "version": "2.31.8"
     },
     "hive": {
       "files": [
@@ -609,13 +609,13 @@
     "neo4j": {
       "files": [
         {
-          "path": "org/neo4j/neo4j-jdbc-full-bundle/6.15.2/neo4j-jdbc-full-bundle-6.15.2.jar",
-          "sha256": "87467ac59712c7b51f330c1c7e2e74396f2fef41061a38e3d911007ca9293c9f",
-          "size": 10708310
+          "path": "org/neo4j/neo4j-jdbc-full-bundle/6.16.0/neo4j-jdbc-full-bundle-6.16.0.jar",
+          "sha256": "5b236e5cdd9155339553590026aba0e75950e6d134c2785b0e138d480d511341",
+          "size": 10779528
         }
       ],
-      "key": "a117040501a18b493443d43b6c7fc516bb814d88e42f36f106abc2a1df0c79c4",
-      "version": "6.15.2"
+      "key": "59cc223fbdad388ea5351ea21a882144810cd2430085f5d16de96ceebe63c63a",
+      "version": "6.16.0"
     },
     "oracle": {
       "files": [
