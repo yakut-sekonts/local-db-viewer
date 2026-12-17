@@ -691,9 +691,9 @@
     "spanner": {
       "files": [
         {
-          "path": "com/google/cloud/google-cloud-spanner-jdbc/2.52.0/google-cloud-spanner-jdbc-2.52.0.jar",
-          "sha256": "81dc8762f136913c839eb05bcd802faafe2f908bacaf449448b865460566a279",
-          "size": 219320
+          "path": "com/google/cloud/google-cloud-spanner-jdbc/2.53.0/google-cloud-spanner-jdbc-2.53.0.jar",
+          "sha256": "0257b54f8abc151416221cf267a6761d7006cec9474b93d5d50c92ea96aad504",
+          "size": 222755
         },
         {
           "path": "com/google/http-client/google-http-client/2.2.1/google-http-client-2.2.1.jar",
@@ -746,23 +746,23 @@
           "size": 347123
         },
         {
-          "path": "com/google/cloud/google-cloud-core-grpc/2.83.0/google-cloud-core-grpc-2.83.0.jar",
-          "sha256": "70ad939af7b0444d99520b31d2c3525b06c4528890fdabc39646bb748232f42a",
+          "path": "com/google/cloud/google-cloud-core-grpc/2.84.0/google-cloud-core-grpc-2.84.0.jar",
+          "sha256": "f7d06759c205dfc328d95d68f46db9c06bdb52f10f3ea76da76c7c8675c56068",
           "size": 16949
         },
         {
-          "path": "com/google/api/gax-grpc/2.93.0/gax-grpc-2.93.0.jar",
-          "sha256": "2ad6405d8e4dd73e730f8912da68e549a90282476df6121210c92158eba6f4d2",
+          "path": "com/google/api/gax-grpc/2.94.0/gax-grpc-2.94.0.jar",
+          "sha256": "7c29c33e3e864e469819e0b93b995be0c7609ade3cfc7eded3b107980f42a2ff",
           "size": 169180
         },
         {
-          "path": "com/google/api/grpc/proto-google-common-protos/2.84.0/proto-google-common-protos-2.84.0.jar",
-          "sha256": "7e50265c5a47ad38b2534137c5cb47d0e7984c45859e57e2884bbe63f91aae48",
+          "path": "com/google/api/grpc/proto-google-common-protos/2.85.0/proto-google-common-protos-2.85.0.jar",
+          "sha256": "d377fd00cdc98b9e7fe7ffc6d01a1976a7291ef3cb89b26751341d87f6449214",
           "size": 2830149
         },
         {
-          "path": "com/google/api/gax/2.93.0/gax-2.93.0.jar",
-          "sha256": "a91ed8c5060066a355128e8930e323d2fe51e837168d316bf92e5822614bbd91",
+          "path": "com/google/api/gax/2.94.0/gax-2.94.0.jar",
+          "sha256": "29daa27d90e756f2d00e1b2d2de9a5d5f40b0a394cec4938645e4c414565fff2",
           "size": 578448
         },
         {
@@ -791,14 +791,14 @@
           "size": 7491
         },
         {
-          "path": "com/google/cloud/google-cloud-spanner/6.130.0/google-cloud-spanner-6.130.0.jar",
-          "sha256": "eece984bb9473e85223ed943aadfcc1ea59f816a41cb550e5b38ab3d639ec6d8",
-          "size": 2055870
+          "path": "com/google/cloud/google-cloud-spanner/6.131.0/google-cloud-spanner-6.131.0.jar",
+          "sha256": "bfd60a47a4e7e9f6bb4357a737a24938479da436aa60107ea03bcb03c948fe29",
+          "size": 2056733
         },
         {
-          "path": "com/google/cloud/grpc-gcp/1.23.0/grpc-gcp-1.23.0.jar",
-          "sha256": "28f69389b418a5bf0e2455dfaba516f369ad2c18d7816002881944b6ae167390",
-          "size": 208551
+          "path": "com/google/cloud/grpc-gcp/1.24.0/grpc-gcp-1.24.0.jar",
+          "sha256": "92151ad13a520ae4872381cd11c2f3056620674d88a920f1a6ea68d95d3a8889",
+          "size": 208550
         },
         {
           "path": "javax/annotation/javax.annotation-api/1.3.2/javax.annotation-api-1.3.2.jar",
@@ -846,14 +846,14 @@
           "size": 76885
         },
         {
-          "path": "com/google/api/grpc/grpc-google-common-protos/2.84.0/grpc-google-common-protos-2.84.0.jar",
-          "sha256": "27f070dd384f93f18b376b9841b2d65c743561fef0ab344b88c896a8d1ed37ac",
-          "size": 34451
+          "path": "com/google/api/grpc/grpc-google-common-protos/2.85.0/grpc-google-common-protos-2.85.0.jar",
+          "sha256": "d13658487c3e574189b80d429be3775c9d818e49580785c546f5e40c09072ac1",
+          "size": 34449
         },
         {
-          "path": "com/google/api/grpc/proto-google-iam-v1/1.79.0/proto-google-iam-v1-1.79.0.jar",
-          "sha256": "bb5819bea219575e257d5fba81c15630781349538d4f8386f19e60003950d670",
-          "size": 178152
+          "path": "com/google/api/grpc/proto-google-iam-v1/1.80.0/proto-google-iam-v1-1.80.0.jar",
+          "sha256": "3f0987b205c2b5cce3bf685ba9a77d65dd10b4943b155f4da68e6a24ef05c74d",
+          "size": 178149
         },
         {
           "path": "io/opencensus/opencensus-contrib-grpc-util/0.31.1/opencensus-contrib-grpc-util-0.31.1.jar",
@@ -911,43 +911,43 @@
           "size": 20593
         },
         {
-          "path": "com/google/cloud/google-cloud-monitoring/3.106.0/google-cloud-monitoring-3.106.0.jar",
-          "sha256": "33503dd41d1dc80b933c881f1c38274d312f278e502f221993e87f89818ff722",
-          "size": 269029
+          "path": "com/google/cloud/google-cloud-monitoring/3.107.0/google-cloud-monitoring-3.107.0.jar",
+          "sha256": "a040b693663395e829dfb81846448648207bfbcf2b2e606b74856b119fc376cf",
+          "size": 269039
         },
         {
-          "path": "com/google/api/grpc/proto-google-cloud-monitoring-v3/3.106.0/proto-google-cloud-monitoring-v3-3.106.0.jar",
-          "sha256": "987e02f8c87420a726659ea8a3755879a6e27bf644ac962db8c5e47302634726",
-          "size": 2036883
+          "path": "com/google/api/grpc/proto-google-cloud-monitoring-v3/3.107.0/proto-google-cloud-monitoring-v3-3.107.0.jar",
+          "sha256": "cb59349fe9168b7b513cddf36e170c99f38d7f8c2f0d6ff56c17bdde3ab68c15",
+          "size": 2036884
         },
         {
-          "path": "com/google/api/grpc/proto-google-cloud-spanner-admin-instance-v1/6.130.0/proto-google-cloud-spanner-admin-instance-v1-6.130.0.jar",
-          "sha256": "db049fd0049973216a3421e5e7ef92d8564e10b859c52d19a1fe22f4ae6b74d4",
-          "size": 630614
+          "path": "com/google/api/grpc/proto-google-cloud-spanner-admin-instance-v1/6.131.0/proto-google-cloud-spanner-admin-instance-v1-6.131.0.jar",
+          "sha256": "df972edd5eb50abb56058fa5706837b54b859085d9ad8b34a3c567a2ca6f3928",
+          "size": 630616
         },
         {
-          "path": "com/google/api/grpc/proto-google-cloud-spanner-admin-database-v1/6.130.0/proto-google-cloud-spanner-admin-database-v1-6.130.0.jar",
-          "sha256": "01ec6601c7d30aa9d1216dc58a136e927207bfd292a372dcd195d76e5de2b582",
-          "size": 788040
+          "path": "com/google/api/grpc/proto-google-cloud-spanner-admin-database-v1/6.131.0/proto-google-cloud-spanner-admin-database-v1-6.131.0.jar",
+          "sha256": "900536266ec07f427b48674a5929722c561af8179390892b5e1df94a4ac2db12",
+          "size": 788043
         },
         {
-          "path": "com/google/api/grpc/grpc-google-cloud-spanner-admin-instance-v1/6.130.0/grpc-google-cloud-spanner-admin-instance-v1-6.130.0.jar",
-          "sha256": "5f13201571f774d8c6b3b4b2e88aa1aadcaed3355f84dafd9382cc117636ae4d",
-          "size": 31036
+          "path": "com/google/api/grpc/grpc-google-cloud-spanner-admin-instance-v1/6.131.0/grpc-google-cloud-spanner-admin-instance-v1-6.131.0.jar",
+          "sha256": "77ef434c51165b5fb01a857bd5dda1528867760615d338c424eabf88090789ac",
+          "size": 31035
         },
         {
-          "path": "com/google/api/grpc/grpc-google-cloud-spanner-v1/6.130.0/grpc-google-cloud-spanner-v1-6.130.0.jar",
-          "sha256": "d9f81af8ba64fb5739df4a1ae132c263621211d32386754e90b9487c9e7eca7b",
-          "size": 27469
+          "path": "com/google/api/grpc/grpc-google-cloud-spanner-v1/6.131.0/grpc-google-cloud-spanner-v1-6.131.0.jar",
+          "sha256": "57ba4f00226a2108dde20d03e3f1c120bbd663d2ece1c75ca65bcfa0d453b797",
+          "size": 27471
         },
         {
-          "path": "com/google/api/grpc/grpc-google-cloud-spanner-admin-database-v1/6.130.0/grpc-google-cloud-spanner-admin-database-v1-6.130.0.jar",
-          "sha256": "a2a3e9ac6a52a3d439093e3aeff2663f5b09165e736dc2cbde01367622b6f14b",
-          "size": 34988
+          "path": "com/google/api/grpc/grpc-google-cloud-spanner-admin-database-v1/6.131.0/grpc-google-cloud-spanner-admin-database-v1-6.131.0.jar",
+          "sha256": "f05dfa3a51b9f1ee556c220b1fff3c9a66acf23524530e96229d547279f7c190",
+          "size": 34985
         },
         {
-          "path": "com/google/api/gax-httpjson/2.93.0/gax-httpjson-2.93.0.jar",
-          "sha256": "b1776f22b79011d06538586302491120bed047e92ff0f2b9dbabde9386db3b3a",
+          "path": "com/google/api/gax-httpjson/2.94.0/gax-httpjson-2.94.0.jar",
+          "sha256": "883c3b49e8d2382973e7becd78821fc23cec704fdac0bddd6e6af18f97e187c6",
           "size": 209656
         },
         {
@@ -1076,9 +1076,9 @@
           "size": 3194
         },
         {
-          "path": "com/google/api/api-common/2.76.0/api-common-2.76.0.jar",
-          "sha256": "2b71efcd13033a4483170446e7a618f83924777986c51c619dbd2c38e442c994",
-          "size": 51613
+          "path": "com/google/api/api-common/2.77.0/api-common-2.77.0.jar",
+          "sha256": "6f1c8a47123b8094582096f44d1da0e4d4643f2f40636cb96005c674e955be1a",
+          "size": 51612
         },
         {
           "path": "com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar",
@@ -1086,24 +1086,24 @@
           "size": 19936
         },
         {
-          "path": "com/google/auth/google-auth-library-oauth2-http/1.60.0/google-auth-library-oauth2-http-1.60.0.jar",
-          "sha256": "1116b7226423167df292f5de63eb26120cbf68e4b49c805ee6c01c0560a18280",
-          "size": 410730
+          "path": "com/google/auth/google-auth-library-oauth2-http/1.61.0/google-auth-library-oauth2-http-1.61.0.jar",
+          "sha256": "203c23ce2f5df9416631ddcd2d899e692b6c163dbda38d8675d061f88201bf86",
+          "size": 411313
         },
         {
-          "path": "com/google/auth/google-auth-library-credentials/1.60.0/google-auth-library-credentials-1.60.0.jar",
-          "sha256": "9a82399dc320d4214b347306914913e7d6599dd2c9ad395130fd184d340fbcf1",
+          "path": "com/google/auth/google-auth-library-credentials/1.61.0/google-auth-library-credentials-1.61.0.jar",
+          "sha256": "837b756f206272285be5cd93c102792bdcbb8cac0ee82edae32c689b4b741227",
           "size": 8994
         },
         {
-          "path": "com/google/cloud/google-cloud-core/2.83.0/google-cloud-core-2.83.0.jar",
-          "sha256": "01290ede13871b7b5e25768ed7920378eda6b4f603c4296076f1623d3efcbe29",
+          "path": "com/google/cloud/google-cloud-core/2.84.0/google-cloud-core-2.84.0.jar",
+          "sha256": "16c433dc9df47eb1f75bb97e09cc73658bec06b557c777e3eee375f1644991d4",
           "size": 142542
         },
         {
-          "path": "com/google/api/grpc/proto-google-cloud-spanner-v1/6.130.0/proto-google-cloud-spanner-v1-6.130.0.jar",
-          "sha256": "d4dcbceefdaf2c7c567c7b564feef1df4b5b4a2787a8bdb4e70839ab442c8cdb",
-          "size": 1166327
+          "path": "com/google/api/grpc/proto-google-cloud-spanner-v1/6.131.0/proto-google-cloud-spanner-v1-6.131.0.jar",
+          "sha256": "bc5844a806298878f147afe089ffdc1fa8c99e171fb7395809ef14ebc68965f7",
+          "size": 1166330
         },
         {
           "path": "io/opentelemetry/opentelemetry-api/1.68.0/opentelemetry-api-1.68.0.jar",
@@ -1116,8 +1116,8 @@
           "size": 3064
         }
       ],
-      "key": "b3d9751beea1f0d5f04d2aade60a45e0d5f2c36dcea1015ae5858dd86dbbe474",
-      "version": "2.52.0"
+      "key": "01ab8fb69732a19266232c56f7c5313166c9c0483e0fc0638cc4e114b61260d6",
+      "version": "2.53.0"
     },
     "sqlite": {
       "files": [
