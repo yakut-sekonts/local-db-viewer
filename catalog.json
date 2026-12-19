@@ -669,13 +669,28 @@
     "redshift": {
       "files": [
         {
-          "path": "com/amazon/redshift/redshift-jdbc42/2.3.0/redshift-jdbc42-2.3.0.jar",
-          "sha256": "133009e292b583654c45e37bce15947d4e17a60a5804f730cb8abd22320b4295",
-          "size": 1144117
+          "path": "com/amazon/redshift/redshift-jdbc42/2.3.1/redshift-jdbc42-2.3.1.jar",
+          "sha256": "ca66f3656ff1960a6fb6dc58cddaa92822c857d5ad499f541b8d42049342d85b",
+          "size": 1159026
+        },
+        {
+          "path": "com/fasterxml/jackson/core/jackson-core/2.21.4/jackson-core-2.21.4.jar",
+          "sha256": "4b40a06396f239f8de2da57419adde6e94e5edc18a2171d471ea05eeed4e5c2d",
+          "size": 594183
+        },
+        {
+          "path": "com/fasterxml/jackson/core/jackson-databind/2.21.4/jackson-databind-2.21.4.jar",
+          "sha256": "3888e9e69ab66fbacaacc9aea0e9ffbf15368288e4aca468b024dba11c09fbf9",
+          "size": 1702879
+        },
+        {
+          "path": "com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.jar",
+          "sha256": "53ca085f4a150f703f49e1aabd935bd03b43e1ea3d55d135438292af22cef56b",
+          "size": 82104
         }
       ],
-      "key": "133fb2d115a95a19c9f8b645cd89c22ea75ab6b06ae8ad54344a48e55b93d3d3",
-      "version": "2.3.0"
+      "key": "3388dda4452582efcff90297f7974b414213653c9f9a6ca89664e7224ce61192",
+      "version": "2.3.1"
     },
     "snowflake": {
       "files": [
