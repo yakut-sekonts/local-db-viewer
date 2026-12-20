@@ -183,13 +183,13 @@
     "h2": {
       "files": [
         {
-          "path": "com/h2database/h2/2.5.252/h2-2.5.252.jar",
-          "sha256": "90b11dc413da82070ef15fc943282c1408e6ffd34fa68998335fea8603b5ff20",
-          "size": 2693360
+          "path": "com/h2database/h2/2.6.260/h2-2.6.260.jar",
+          "sha256": "f56d88d44918981255857ae400f0df7f81cc4b085dd93b0aedccd76f76b9dbc7",
+          "size": 2717208
         }
       ],
-      "key": "cbf1bb6b1bb84e7bf34c1efaf1102d3a15e0700b0a3131c39430ef1b65bdb15b",
-      "version": "2.5.252"
+      "key": "5ee1fab044a6f74928b2880ccd6ffa7258b26b4fa198320d613ccab945173045",
+      "version": "2.6.260"
     },
     "hana": {
       "files": [
