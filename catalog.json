@@ -609,13 +609,13 @@
     "neo4j": {
       "files": [
         {
-          "path": "org/neo4j/neo4j-jdbc-full-bundle/6.16.0/neo4j-jdbc-full-bundle-6.16.0.jar",
-          "sha256": "5b236e5cdd9155339553590026aba0e75950e6d134c2785b0e138d480d511341",
-          "size": 10779528
+          "path": "org/neo4j/neo4j-jdbc-full-bundle/6.17.0/neo4j-jdbc-full-bundle-6.17.0.jar",
+          "sha256": "8291c29f553f97495114d64c39b25fb84cb06318842b9e63f331e6988a7b8f25",
+          "size": 10831221
         }
       ],
-      "key": "59cc223fbdad388ea5351ea21a882144810cd2430085f5d16de96ceebe63c63a",
-      "version": "6.16.0"
+      "key": "8205452c0ffa0b231a73752709441943d7c8047b96f9cf872f5e5a243ce1f4a1",
+      "version": "6.17.0"
     },
     "oracle": {
       "files": [
